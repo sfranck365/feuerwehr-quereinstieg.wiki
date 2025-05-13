@@ -1,7 +1,7 @@
 # 🚒 Feuerwehr-Wiki
 
 ## 🧍‍♂️ Persönliche Sicherheit & Versicherung
-- [Unfallversicherung](Unfallversicherung)
+- [01. Unfallversicherung](Unfallversicherung)
 - [Persönliche Ausrüstung](Persönliche-Ausrüstung)
 
 ## 🚒 Fahrzeuge & Ausrüstung
