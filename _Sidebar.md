@@ -6,7 +6,7 @@
 
 ## 🚒 Fahrzeuge & Ausrüstung
 - [Fahrzeugkunde](02.-Fahrzeugkunde)
-- [Löschgeräte, Schläuche, Armaturen](04.-Löschgeräte-Schläuche-Armaturen)
+- [Löschgeräte, Schläuche, Armaturen](04.-Löschgeräte,-Schläuche,-Armaturen)
 - [Beleuchtungs- und Warngeräte](05.-Beleuchtungs-und-Warngeräte)
 
 ## 🛠️ Technische Hilfeleistung & Rettung
