@@ -11,7 +11,7 @@
 
 ## 🛠️ Technische Hilfeleistung & Rettung
 - [Einfache technische Hilfeleistung](05.-Geräte-für-einfache-technische-Hilfeleistung)
-- [Rettungsgeräte – Leitern](07.-Rettungsgeräte-Leitern)
+- [Rettungsgeräte – Leitern](06.-Rettungsgeräte-‐-Leitern)
 - [Rettungsgeräte – Sonstige](07.-Rettungsgerät-‐-Sonstige)
 
 ## 📋 Taktik & Organisation
