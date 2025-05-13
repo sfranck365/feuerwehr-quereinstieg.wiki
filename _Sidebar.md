@@ -2,18 +2,18 @@
 
 ## 🧍‍♂️ Persönliche Sicherheit & Versicherung
 - [Unfallversicherung](01.-Unfallversicherung)
-- [Persönliche Ausrüstung](Persönliche-Ausrüstung)
+- [Persönliche Ausrüstung](02.-Persönliche-Ausrüstung)
 
 ## 🚒 Fahrzeuge & Ausrüstung
-- [Fahrzeugkunde](Fahrzeugkunde)
-- [Löschgeräte, Schläuche, Armaturen](Löschgeräte-Schläuche-Armaturen)
-- [Beleuchtungs- und Warngeräte](Beleuchtungs-und-Warngeräte)
+- [Fahrzeugkunde](03.-Fahrzeugkunde)
+- [Löschgeräte, Schläuche, Armaturen](04.-Löschgeräte-Schläuche-Armaturen)
+- [Beleuchtungs- und Warngeräte](05.-Beleuchtungs-und-Warngeräte)
 
 ## 🛠️ Technische Hilfeleistung & Rettung
-- [Einfache technische Hilfeleistung](Einfache-technische-Hilfeleistung)
-- [Rettungsgeräte – Leitern](Rettungsgeräte-Leitern)
-- [Rettungsgeräte – Sonstige](Rettungsgeräte-Sonstige)
+- [Einfache technische Hilfeleistung](06.-Einfache-technische-Hilfeleistung)
+- [Rettungsgeräte – Leitern](07.-Rettungsgeräte-Leitern)
+- [Rettungsgeräte – Sonstige](08.-Rettungsgeräte-Sonstige)
 
 ## 📋 Taktik & Organisation
-- [Einheiten im Löscheinsatz](Einheiten-im-Löscheinsatz)
-- [Einheiten im Hilfeleistungseinsatz](Einheiten-im-Hilfeleistungseinsatz)
+- [Einheiten im Löscheinsatz](09.-Einheiten-im-Löscheinsatz)
+- [Einheiten im Hilfeleistungseinsatz](10.-Einheiten-im-Hilfeleistungseinsatz)
