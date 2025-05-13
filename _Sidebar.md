@@ -2,7 +2,7 @@
 
 ## 🧍‍♂️ Persönliche Sicherheit & Versicherung
 - [Unfallversicherung](01.-Unfallversicherung)
-- [Persönliche Ausrüstung](03.-Persönliche-Ausrüstung)
+- [Persönliche Ausrüstung](03.-Persönliche-Ausrüstung-und-erweiterte-Ausrüstung)
 
 ## 🚒 Fahrzeuge & Ausrüstung
 - [Fahrzeugkunde](02.-Fahrzeugkunde)
