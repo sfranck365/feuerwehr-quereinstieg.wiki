@@ -10,7 +10,7 @@
 - [Beleuchtungs- und Warngeräte](08.-Beleuchtungs‐-und-Warngeräte)
 
 ## 🛠️ Technische Hilfeleistung & Rettung
-- [Einfache technische Hilfeleistung](06.-Einfache-technische-Hilfeleistung)
+- [Einfache technische Hilfeleistung](05.-Geräte-für-einfache-technische-Hilfeleistung)
 - [Rettungsgeräte – Leitern](07.-Rettungsgeräte-Leitern)
 - [Rettungsgeräte – Sonstige](08.-Rettungsgeräte-Sonstige)
 
