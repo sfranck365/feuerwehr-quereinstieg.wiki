@@ -2,10 +2,10 @@
 
 ## 🧍‍♂️ Persönliche Sicherheit & Versicherung
 - [Unfallversicherung](01.-Unfallversicherung)
-- [Persönliche Ausrüstung](02.-Persönliche-Ausrüstung)
+- [Persönliche Ausrüstung](03.-Persönliche-Ausrüstung)
 
 ## 🚒 Fahrzeuge & Ausrüstung
-- [Fahrzeugkunde](03.-Fahrzeugkunde)
+- [Fahrzeugkunde](02.-Fahrzeugkunde)
 - [Löschgeräte, Schläuche, Armaturen](04.-Löschgeräte-Schläuche-Armaturen)
 - [Beleuchtungs- und Warngeräte](05.-Beleuchtungs-und-Warngeräte)
 
